@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-garmentpurifier"
+description = "Bilingual (English + Chinese) semantic garment caption purifier & dynamic anti-conflict negative prompt engine for ComfyUI virtual try-on workflows."
+version = "2.0.0"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/AndreHallfes974/ComfyUI-GarmentPurifier"
+
+[tool.comfy]
+PublisherId = ""
+DisplayName = "ComfyUI GarmentPurifier"
+Icon = ""
